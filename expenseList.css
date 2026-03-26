@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(224, 222, 222);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+}
+
+.main{
+    margin-top: 40px;
+    width: 60%;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card{
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.card h3{
+    color: green;
+}
+
+.card p{
+    margin-top: 5px;
+}

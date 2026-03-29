@@ -144,7 +144,7 @@ localStorage.setItem(expenseName + "_" + date, JSON.stringify(expense));
 
 ## 🚀 Future Improvements
 
-* Add **Edit / Delete Expense**
+* Add **Update / Delete Expense**
 * Add **Total Expense Calculation**
 * Add **Logout Feature**
 * Convert to **React**
